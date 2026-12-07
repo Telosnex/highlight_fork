@@ -32,7 +32,7 @@ jobs:
         with:
           persist-credentials: false
           submodules: true
-      - uses: Telosnex/telosnex_ci_tools/actions/setup-flutter@c3a786b32e7080770fad75d56fb6a0c43755ed1f # v0.5.27
+      - uses: Telosnex/telosnex_ci_tools/actions/setup-flutter@7567697c56a14f65bde9ac672d508472ca9d2791 # v0.5.28
       - run: dart pub get && dart test -r expanded
         working-directory: highlight
       - run: flutter pub get && flutter test -r expanded
@@ -57,7 +57,7 @@ jobs:
         with:
           persist-credentials: false
           submodules: true
-      - uses: Telosnex/telosnex_ci_tools/actions/setup-flutter@c3a786b32e7080770fad75d56fb6a0c43755ed1f # v0.5.27
+      - uses: Telosnex/telosnex_ci_tools/actions/setup-flutter@7567697c56a14f65bde9ac672d508472ca9d2791 # v0.5.28
       # dart test skips the VM-only files (@TestOn('vm'): fixtures read with
       # dart:io).
       - run: |
